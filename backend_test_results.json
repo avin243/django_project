@@ -1,0 +1,68 @@
+{
+  "timestamp": "2026-01-21T09:23:55.806263",
+  "total_tests": 12,
+  "passed_tests": 12,
+  "success_rate": 100.0,
+  "test_details": [
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get User Info",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get User Stats",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Create Issue",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get All Issues",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get My Issues",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Issue Detail",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Update Issue Status",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Leaderboard",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Issues by Category",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Issues by Status",
+      "success": true,
+      "details": ""
+    }
+  ]
+}
