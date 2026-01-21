@@ -1,0 +1,142 @@
+{
+  "identity": {
+    "name": "RoadRakshaka",
+    "tagline": "Empowering Citizens, Fixing Roads.",
+    "tone": "Professional, Trustworthy, Urgent, Community-driven",
+    "archetype": "Swiss & High-Contrast (Authority) mixed with Civic Utility",
+    "theme_strategy": "Light Mode Primary (Trust/Transparency). Dark Mode optional for night reporting."
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Work Sans, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "headings": "font-bold (700) or font-semibold (600)",
+      "body": "font-normal (400)",
+      "cta": "font-medium (500)"
+    },
+    "scale": {
+      "h1": "text-4xl md:text-6xl tracking-tight",
+      "h2": "text-3xl md:text-4xl tracking-tight",
+      "h3": "text-2xl font-semibold",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm text-muted-foreground"
+    },
+    "import_url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Work+Sans:wght@400;600;700&display=swap"
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Authority Blue",
+        "hex": "#0F172A",
+        "tailwind": "bg-slate-900 text-white"
+      },
+      "brand": {
+        "name": "Action Orange",
+        "hex": "#F97316",
+        "tailwind": "bg-orange-500 text-white hover:bg-orange-600"
+      },
+      "background": {
+        "light": "#F8FAFC",
+        "dark": "#020617"
+      },
+      "surface": {
+        "light": "#FFFFFF",
+        "dark": "#0F172A"
+      },
+      "status": {
+        "success": "text-emerald-600 bg-emerald-50 border-emerald-200",
+        "warning": "text-amber-600 bg-amber-50 border-amber-200",
+        "error": "text-rose-600 bg-rose-50 border-rose-200",
+        "neutral": "text-slate-600 bg-slate-50 border-slate-200"
+      }
+    },
+    "gradients": {
+      "hero": "bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900",
+      "accent": "bg-gradient-to-r from-orange-500 to-amber-500"
+    }
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-6 md:p-12 lg:p-24",
+      "section_gap": "gap-12 md:gap-24",
+      "element_gap": "gap-4 md:gap-6"
+    },
+    "grid_system": {
+      "marketing": "grid grid-cols-1 md:grid-cols-12 gap-8 (Tetris Grid)",
+      "dashboard": "grid grid-cols-1 md:grid-cols-4 gap-6 (High Density)",
+      "form": "max-w-2xl mx-auto space-y-8"
+    },
+    "border_radius": {
+      "outer": "rounded-xl",
+      "inner": "rounded-lg",
+      "button": "rounded-md"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-slate-900 text-white hover:bg-slate-800 shadow-sm h-11 px-8 rounded-md font-medium transition-all active:scale-95",
+      "secondary": "bg-white border border-slate-200 text-slate-900 hover:bg-slate-50 h-11 px-8 rounded-md font-medium transition-all",
+      "destructive": "bg-rose-600 text-white hover:bg-rose-700 h-11 px-8 rounded-md"
+    },
+    "cards": {
+      "style": "Grid Borders",
+      "classes": "bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow duration-200"
+    },
+    "inputs": {
+      "style": "Clean & Accessible",
+      "classes": "h-11 border-slate-200 focus:ring-2 focus:ring-slate-900 focus:border-transparent rounded-md bg-white"
+    },
+    "navigation": {
+      "style": "Sticky Glass",
+      "classes": "sticky top-0 z-50 w-full border-b border-slate-200 bg-white/80 backdrop-blur-xl"
+    }
+  },
+  "visual_enhancers": {
+    "textures": "Use subtle noise overlay on solid backgrounds to reduce digital flatness.",
+    "shadows": "shadow-[0_2px_8px_rgba(0,0,0,0.04)] for cards, shadow-[0_8px_30px_rgba(0,0,0,0.12)] for modals",
+    "motion": {
+      "library": "framer-motion",
+      "transitions": "transition-all duration-200 ease-out",
+      "hover": "hover:-translate-y-1 hover:shadow-lg"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1598803933404-4ced6b3e6555",
+      "community_hero": "https://images.unsplash.com/photo-1728128527951-2c9de387ce50",
+      "issue_pothole": "https://images.unsplash.com/photo-1640236889868-97b4708793d0",
+      "issue_garbage": "https://images.unsplash.com/photo-1584626991474-29ea3228da8c",
+      "issue_streetlight": "https://images.unsplash.com/photo-1526983564223-0e3a7b090f70",
+      "map_placeholder": "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80"
+    },
+    "icons": "lucide-react (AlertTriangle, MapPin, Camera, CheckCircle, Users, BarChart3)"
+  },
+  "libraries": {
+    "maps": "react-leaflet (OpenStreetMap) - Free and open source, perfect for civic tech.",
+    "charts": "recharts (via shadcn/ui charts)",
+    "motion": "framer-motion",
+    "icons": "lucide-react",
+    "toast": "sonner"
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALLATION: Run `npm install framer-motion react-leaflet leaflet recharts lucide-react sonner clsx tailwind-merge`.",
+    "2. FONTS: Add the Google Fonts import to `index.css` immediately.",
+    "3. MAPS: Create a reusable `MapComponent` using react-leaflet. Ensure it handles resizing correctly.",
+    "4. FORMS: Use `react-hook-form` + `zod` for the Issue Reporting form. It must be robust.",
+    "5. DASHBOARD: Implement the 'High Density' grid for the dashboard. Use the 'Grid Borders' style for widgets.",
+    "6. ACCESSIBILITY: Ensure all form inputs have labels and all images have alt text. Use semantic HTML.",
+    "7. THEME: Default to Light Mode. The 'Authority Blue' is for headers/nav, 'Action Orange' is for primary CTAs."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Avoid 'AI Slop': Do not use generic centered layouts or default blue/gray palettes.",
+    "Use 2-3x more spacing than typical designs.",
+    "Every interaction needs micro-animations (hover, focus, active).",
+    "Use 'sonner' for all notifications.",
+    "All interactive elements MUST include `data-testid`.",
+    "Do not use gradients for text or backgrounds unless specified in the 'gradients' section.",
+    "Ensure text contrast meets WCAG AA standards."
+  ]
+}
